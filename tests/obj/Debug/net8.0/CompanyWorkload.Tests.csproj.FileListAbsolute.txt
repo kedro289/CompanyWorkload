@@ -99,3 +99,4 @@ C:\Users\kedro\Desktop\Программированье\ларчик 2\CompanyWo
 C:\Users\kedro\Desktop\Программированье\ларчик 2\CompanyWorkload\tests\obj\Debug\net8.0\CompanyWorkload.Tests.pdb
 C:\Users\kedro\Desktop\Программированье\ларчик 2\CompanyWorkload\tests\obj\Debug\net8.0\CompanyWorkload.Tests.genruntimeconfig.cache
 C:\Users\kedro\Desktop\Программированье\ларчик 2\CompanyWorkload\tests\obj\Debug\net8.0\ref\CompanyWorkload.Tests.dll
+C:\Users\kedro\Desktop\Программированье\ларчик 2\CompanyWorkload\tests\obj\Debug\net8.0\CompanyWorkload.Tests.sourcelink.json

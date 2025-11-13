@@ -9,3 +9,4 @@ C:\Users\kedro\Desktop\Программированье\ларчик 2\CompanyWo
 C:\Users\kedro\Desktop\Программированье\ларчик 2\CompanyWorkload\src\Domain\obj\Debug\net8.0\refint\CompanyWorkload.Domain.dll
 C:\Users\kedro\Desktop\Программированье\ларчик 2\CompanyWorkload\src\Domain\obj\Debug\net8.0\CompanyWorkload.Domain.pdb
 C:\Users\kedro\Desktop\Программированье\ларчик 2\CompanyWorkload\src\Domain\obj\Debug\net8.0\ref\CompanyWorkload.Domain.dll
+C:\Users\kedro\Desktop\Программированье\ларчик 2\CompanyWorkload\src\Domain\obj\Debug\net8.0\CompanyWorkload.Domain.sourcelink.json

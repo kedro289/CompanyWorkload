@@ -113,3 +113,4 @@ C:\Users\kedro\Desktop\Программированье\ларчик 2\CompanyWo
 C:\Users\kedro\Desktop\Программированье\ларчик 2\CompanyWorkload\src\CompanyWorkload.Api\obj\Debug\net8.0\CompanyWorkload.Api.pdb
 C:\Users\kedro\Desktop\Программированье\ларчик 2\CompanyWorkload\src\CompanyWorkload.Api\obj\Debug\net8.0\CompanyWorkload.Api.genruntimeconfig.cache
 C:\Users\kedro\Desktop\Программированье\ларчик 2\CompanyWorkload\src\CompanyWorkload.Api\obj\Debug\net8.0\ref\CompanyWorkload.Api.dll
+C:\Users\kedro\Desktop\Программированье\ларчик 2\CompanyWorkload\src\CompanyWorkload.Api\obj\Debug\net8.0\CompanyWorkload.Api.sourcelink.json

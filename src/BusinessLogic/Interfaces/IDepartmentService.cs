@@ -1,7 +1,13 @@
 using CompanyWorkload.Domain.DTO.Departments;
 
-namespace CompanyWorkload.BusinessLogic.Interfaces;
-
-public interface IDepartmentService : ICrudService<DepartmentReadDto, DepartmentCreateDto, DepartmentUpdateDto>
+namespace CompanyWorkload.BusinessLogic.Interfaces
 {
+    public interface IDepartmentService
+    {
+        Task<IEnumerable<DepartmentReadDto>> GetAllAsync();
+        Task<DepartmentReadDto?> GetByIdAsync(int id);
+        Task<DepartmentReadDto> CreateAsync(DepartmentCreateDto dto);
+        Task<bool> UpdateAsync(int id, DepartmentUpdateDto dto);
+        Task<bool> DeleteAsync(int id);
+    }
 }

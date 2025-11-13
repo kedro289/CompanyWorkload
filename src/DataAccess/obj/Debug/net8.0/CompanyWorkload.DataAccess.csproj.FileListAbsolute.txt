@@ -15,3 +15,4 @@ C:\Users\kedro\Desktop\Программированье\ларчик 2\CompanyWo
 C:\Users\kedro\Desktop\Программированье\ларчик 2\CompanyWorkload\src\DataAccess\obj\Debug\net8.0\CompanyWorkload.DataAccess.pdb
 C:\Users\kedro\Desktop\Программированье\ларчик 2\CompanyWorkload\src\DataAccess\obj\Debug\net8.0\CompanyWorkload.DataAccess.genruntimeconfig.cache
 C:\Users\kedro\Desktop\Программированье\ларчик 2\CompanyWorkload\src\DataAccess\obj\Debug\net8.0\ref\CompanyWorkload.DataAccess.dll
+C:\Users\kedro\Desktop\Программированье\ларчик 2\CompanyWorkload\src\DataAccess\obj\Debug\net8.0\CompanyWorkload.DataAccess.sourcelink.json
